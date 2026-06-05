@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "fullName": "Demo User",
+    "email": "demo@example.com",
+    "passwordHash": "$2b$10$EKvid.VFqa5TtUNvc9BYm.zcyNZ/IXoK4M03GfCkbCDXPNDqIWemy"
+  },
+  {
+    "id": 2,
+    "fullName": "Bohdan Dehtiar",
+    "email": "degtyar@gmail.com",
+    "passwordHash": "$2b$10$dLTmHFf7HMAtj2H0VCBepuLqie7jh17BoBhEe7Pa5vSiZ.P68CvhW"
+  }
+]

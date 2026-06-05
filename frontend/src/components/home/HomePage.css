@@ -1,0 +1,132 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.bookmarks-status {
+  padding: 1rem 15px;
+  color: var(--text-secondary, #666);
+}
+
+.bookmarks-status--error button {
+  margin-left: 0.5rem;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--content-background);
+  padding: 0 15px;
+}
+
+.logout-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.add-bookmark {
+  height: 40px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  background-color: var(--green-background);
+  color: var(--white-color);
+  padding: 0px 20px;
+  margin: var(--section-margin);
+}
+
+.add-bookmark:focus {
+  outline: 2px solid var(--selection-border-color);
+  outline-offset: 2px;
+}
+
+.home-logout:hover {
+  background-color: rgba(26, 92, 82, 0.08);
+}
+
+.menu-container {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  width: 60%;
+  min-width: 200px;
+}
+
+.burger-menu {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: transparent;
+  cursor: pointer;
+
+  opacity: 1;
+  transition: opacity 600ms ease;
+}
+
+.burger-menu.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+.burger-menu:hover {
+  background-color: rgba(26, 92, 82, 0.08);
+}
+
+.bookmarks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 32px;
+  color: var(--title-color);
+
+  h3 {
+    font-weight: 600;
+    font-size: 24px;
+  }
+
+  span {
+    color: var(--green-background);
+  }
+
+  .sort-button:hover {
+    filter: brightness(0.9)
+  }
+}
+
+
+@media (min-width: 1023px) {
+  .burger-menu {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .add-bookmark {
+    padding: 0px 15px;
+  }
+
+  .add-icon {
+    font-size: 25px;
+    padding: 0;
+  }
+
+  .add-text {
+    display: none;
+  }
+}

@@ -1,0 +1,10 @@
+.bookmark-label {
+    display: flex;
+    align-items: center;
+    height: 35px;
+
+    h3 {
+        margin: 0 10px;
+        color: var(--title-color);
+    }
+}

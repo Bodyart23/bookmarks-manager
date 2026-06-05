@@ -1,0 +1,20 @@
+.search {
+    width: 100%;
+    max-width: 350px;
+    height: 40px;
+    padding-left: 36px;
+    margin: 15px;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 18px;
+    color: var(--title-color);
+    background-color: var(--input-background);
+}
+
+.search:focus {
+    outline: 2px solid var(--selection-border-color);
+}
+
+.search::placeholder {
+  color: var(--text-color);
+}

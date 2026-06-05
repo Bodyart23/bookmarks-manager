@@ -1,0 +1,46 @@
+.confirm-title {
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0;
+    margin-top: 20px;
+    color: var(--title-color);
+}
+
+.confirm-description {
+    color: var(--text-color);
+    font-weight: 400;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.confirm {
+    height: 44px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    background-color: var(--green-background);
+    color: var(--white-color);
+    margin: var(--section-margin);
+    padding: 0 15px;
+}
+
+.delete {
+    background-color: #CB0A04;
+}
+
+.cancel {
+    height: 44px;
+    padding: 0 15px;
+    margin: var(--section-margin);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 18px;
+    background: transparent;
+    color: var(--title-color);
+    cursor: pointer;
+}

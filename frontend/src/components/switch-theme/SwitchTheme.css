@@ -1,0 +1,36 @@
+.switch {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 50px;
+    height: 26px;
+    background: var(--page-background);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    position: relative;
+    cursor: pointer;
+    transition: 0.3s;
+
+    img {
+        padding: 0 5px;
+    }
+}
+
+.thumb {
+    width: 22px;
+    height: 22px;
+    background: #ffffff4d;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    position: absolute;
+    left: 1px;
+    transition: 0.3s;
+}
+
+.switch.on {
+    background: var(--green-background);
+}
+
+.switch.on .thumb {
+    left: 25px;
+}

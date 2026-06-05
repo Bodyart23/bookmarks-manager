@@ -1,0 +1,6 @@
+.icon {
+    background: var(--green-background);
+    padding: 6px;
+    fill: var(--white-color);
+    border-radius: 8px;
+}

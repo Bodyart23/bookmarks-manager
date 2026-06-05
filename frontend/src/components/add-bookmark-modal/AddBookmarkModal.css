@@ -1,0 +1,40 @@
+.title {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--title-color);
+}
+
+.description {
+    color: var(--text-color);
+    font-weight: 400;
+}
+
+.add-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding-top: 15px;
+}
+
+.add-button {
+    height: 44px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    background-color: var(--green-background);
+    color: var(--white-color);
+    margin: var(--section-margin);
+    padding: 0 15px;
+}
+
+.cancel-button {
+    height: 44px;
+    padding: 0 15px;
+    margin: var(--section-margin);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 18px;
+    background: transparent;
+    color: var(--title-color);
+    cursor: pointer;
+}

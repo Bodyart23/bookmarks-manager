@@ -1,0 +1,36 @@
+.input-container {
+    display: flex;
+    flex-direction: column;
+    margin: var(--section-margin);
+}
+
+.input-label {
+    margin: 5px 0;
+    font-weight: 600;
+    color: var(--title-color);
+}
+
+.input {
+    height: 44px;
+    padding: 0px 10px;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 18px;
+    color: var(--title-color);
+    background: transparent;
+}
+
+.error{
+    border: 2px solid #fd4646cf;
+}
+
+
+.input:focus {
+    outline: 2px solid var(--selection-border-color);
+    background-color: var(--selection-color) !important;
+}
+
+
+.input::placeholder {
+  color: var(--text-color);
+}

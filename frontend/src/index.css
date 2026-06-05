@@ -1,0 +1,68 @@
+:root {
+  --page-background: #E8F0EE;
+  --content-background: #FFFFFF;
+  --selection-color: #E8F0EE;
+  --selection-border-color: #014745;
+  --dropdown-color: #FFFFFF;
+  --tag-color: #E8F0EE;
+  --title-color: #051513;
+  --text-color: #4C5C59;
+  --border-color: #E9EAEB;
+  --checkbox-selection-background: #014745;
+  --checkbox-border-color: #E9EAEB;
+  --tag-checkbox-border: #e9eaeb;
+  --tag-checkbox-checked-bg: #014745;
+  --tag-checkbox-check: #ffffff;
+  --input-background: #FFFFFF;
+  --icon-color: #4C5C59;
+  --toast-background: #FFFFFF;
+
+  --green-background: #014745;
+  --white-color: white;
+  --gray-color: #4C5C59;
+  --black-color: black;
+
+  --section-padding: 10px 0;
+  --section-margin: 10px 0;
+  --padding: 20px;
+
+  --header-margin: 15px 30px;
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+
+[data-theme="dark"] {
+  --page-background: #001414;
+  --content-background: #001F1F;
+  --selection-color: #002E2D;
+  --selection-border-color: #B1B9B9;
+  --dropdown-color: #002E2D;
+  --title-color: #FFFFFF;
+  --text-color: #B1B9B9;
+  --border-color: #004241;
+  --checkbox-border-color: #00706e;
+  --checkbox-selection-background: #014745;
+  --tag-color: #002E2D;
+  --input-background: #002E2D;
+  --icon-color: #FFFFFF;
+  --tag-checkbox-border: #00706e;
+  --tag-checkbox-checked-bg: #014745;
+  --tag-checkbox-check: #ffffff;
+  --toast-background: #014745;
+}
+
+
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+}
